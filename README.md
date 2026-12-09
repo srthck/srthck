@@ -209,17 +209,6 @@ Deterministic and hashed — identical input yields an identical decision hash, 
 
 ---
 
-### 📌 Pinned
-
-<div align="center">
-
-<a href="https://github.com/srthck/trustmesh"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srthck&repo=trustmesh&theme=transparent&hide_border=true&title_color=2563EB&text_color=94A3B8&icon_color=2563EB" width="48%" alt="TrustMesh" /></a>
-<a href="https://github.com/srthck/preflight"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srthck&repo=preflight&theme=transparent&hide_border=true&title_color=2563EB&text_color=94A3B8&icon_color=2563EB" width="48%" alt="PreFlight" /></a>
-
-</div>
-
----
-
 ## 🧵 The Through Line
 
 | | Uncertainty about | Refuses to | Returns |
@@ -236,26 +225,13 @@ Same instinct every time: **make uncertainty explicit, make the decision explain
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=srthck&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&hide=issues&title_color=2563EB&text_color=94A3B8&icon_color=2563EB" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srthck&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=94A3B8" height="165" alt="Top languages" />
-
-<br>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=srthck&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=94A3B8&currStreakNum=94A3B8&sideNums=94A3B8&dates=94A3B8" alt="GitHub streak" />
 
-</div>
+<br><br>
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=srthck&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies" />
+<img src="https://ghchart.rshah.org/2563EB/srthck" width="95%" alt="Contribution graph" />
 
 </div>
-
-### 📈 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=srthck&bg_color=020617&color=2563EB&line=2563EB&point=F8FAFC&area=true&area_color=1E3A8A&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 ---
 
