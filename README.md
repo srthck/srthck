@@ -2,13 +2,21 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1E3A8A,100:2563EB&height=180&section=header&text=Sarthak%20Kadam&fontSize=52&fontAlignY=36&fontColor=F8FAFC&desc=Correctness-critical%20backend%20%C2%B7%20Fintech%20%C2%B7%20ML%20systems&descAlignY=58&descSize=15&animation=fadeIn" width="100%"/>
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=720&lines=Correctness-critical+backend+engineer;One+merged+fix+in+XGBoost;A+platform+a+real+business+runs+on;Idempotent.+Deterministic.+Fail+closed." alt="Typing SVG" /></a>
+
 **B.Tech CSE @ MIT ADT University, Pune · 2028**
 
-[LinkedIn](https://www.linkedin.com/in/sarthak-kadam-102134360) · [LeetCode](https://leetcode.com/u/sarthak6001/) · [Email](mailto:sarthakkadam.sk07@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-kadam-102134360)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sarthak6001/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarthakkadam.sk07@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=srthck&label=Profile+views&color=2563EB&style=flat)
 
 </div>
 
 ---
+
+## 🚀 About Me
 
 ```
          happy path                    where I work
@@ -19,13 +27,52 @@
     the migration runs      │   the rollback has nowhere to go
 ```
 
-I build systems where being *wrong* is more expensive than being *slow*: money that must balance to the paisa, decisions that must be reconstructable years later, deployments that must fail closed. One merged fix in XGBoost, one platform a real business runs on, two engines that refuse to turn uncertainty into confidence.
+🔭 I build systems where being *wrong* is more expensive than being *slow*: money that must balance to the paisa, decisions that must be reconstructable years later, deployments that must fail closed.
 
-**Currently:** C++ and algorithms · gradient boosting internals · ML for credit and payment risk
+🏆 One merged fix in XGBoost, one platform a real business runs on, two engines that refuse to turn uncertainty into confidence.
+
+🐛 Fun fact: a one-line diff, and finding it was the work.
+
+🌱 **Currently:** C++ and algorithms · gradient boosting internals · ML for credit and payment risk
 
 ---
 
-## Open source
+## 🛠️ Tech Arsenal
+
+### 💻 Languages
+<img src="https://skillicons.dev/icons?i=cpp,py,ts,java&perline=8" alt="Languages" />
+
+### ⚙️ Backend & Frontend
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma,react,nextjs&perline=8" alt="Backend and frontend" />
+
+### 🗄️ Databases
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb&perline=8" alt="Databases" />
+
+### 🤖 ML & Data
+<img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn&perline=8" alt="ML and data" />
+
+### 🧰 Tooling
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode&perline=8" alt="Tooling" />
+
+### 🔥 Skill Badges
+
+![XGBoost](https://img.shields.io/badge/XGBoost-Merged_PR-2563EB?style=for-the-badge)
+![pytest](https://img.shields.io/badge/pytest-1062_tests-1E3A8A?style=for-the-badge)
+![Playwright](https://img.shields.io/badge/Playwright-E2E-1E3A8A?style=for-the-badge)
+![mypy](https://img.shields.io/badge/mypy-strict-1E3A8A?style=for-the-badge)
+![Tree-sitter](https://img.shields.io/badge/Tree--sitter-AST-1E3A8A?style=for-the-badge)
+![SQLGlot](https://img.shields.io/badge/SQLGlot-SQL_parsing-1E3A8A?style=for-the-badge)
+![Razorpay](https://img.shields.io/badge/Razorpay-API-1E3A8A?style=for-the-badge)
+
+![ACID](https://img.shields.io/badge/ACID-Transactions-020617?style=for-the-badge)
+![Idempotency](https://img.shields.io/badge/Idempotency-Keys-020617?style=for-the-badge)
+![Concurrency](https://img.shields.io/badge/Concurrency-Control-020617?style=for-the-badge)
+![Audit](https://img.shields.io/badge/Append--only-Audit_Trails-020617?style=for-the-badge)
+![Replay](https://img.shields.io/badge/Deterministic-Replay-020617?style=for-the-badge)
+
+---
+
+## 🌍 Open Source
 
 ### XGBoost · numerical stability in the multiclass objective
 
@@ -48,19 +95,19 @@ A one-line diff. Finding it was the work.
 
 | | |
 |---|---|
-| **Found by** | Me — reproduction script, root-cause writeup, filed as an issue |
-| **Confirmed** | Maintainer, same day |
-| **Patched** | CPU (C++) and CUDA kernels |
-| **Proved** | Regression test shifting all margins by −110, asserting gradient and pseudo-Hessian invariance — fails on unpatched code |
-| **Verified** | 790 tests passed · 0 failed |
-| **Disclosed** | ≤ 4.8e-6 margin drift over 100 boosting rounds |
-| **Merged** | 6 days after the report |
+| 🔎 **Found by** | Me — reproduction script, root-cause writeup, filed as an issue |
+| ✅ **Confirmed** | Maintainer, same day |
+| 🩹 **Patched** | CPU (C++) and CUDA kernels |
+| 🧪 **Proved** | Regression test shifting all margins by −110, asserting gradient and pseudo-Hessian invariance — fails on unpatched code |
+| 📊 **Verified** | 790 tests passed · 0 failed |
+| 📢 **Disclosed** | ≤ 4.8e-6 margin drift over 100 boosting rounds |
+| 🚢 **Merged** | 6 days after the report |
 
 <sub>CUDA not executed locally — no GPU build available. CI covered that path.</sub>
 
 ---
 
-## Systems
+## 🧱 Systems
 
 ### [TrackMarg](https://trackmarg.in) · transport & ledger platform <kbd>production</kbd>
 
@@ -162,7 +209,18 @@ Deterministic and hashed — identical input yields an identical decision hash, 
 
 ---
 
-## The through line
+### 📌 Pinned
+
+<div align="center">
+
+<a href="https://github.com/srthck/trustmesh"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srthck&repo=trustmesh&theme=transparent&hide_border=true&title_color=2563EB&text_color=94A3B8&icon_color=2563EB" width="48%" alt="TrustMesh" /></a>
+<a href="https://github.com/srthck/preflight"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srthck&repo=preflight&theme=transparent&hide_border=true&title_color=2563EB&text_color=94A3B8&icon_color=2563EB" width="48%" alt="PreFlight" /></a>
+
+</div>
+
+---
+
+## 🧵 The Through Line
 
 | | Uncertainty about | Refuses to | Returns |
 |---|---|---|---|
@@ -174,19 +232,45 @@ Same instinct every time: **make uncertainty explicit, make the decision explain
 
 ---
 
-## Stack
-
-| | |
-|---|---|
-| **Languages** | C++ · Python · TypeScript · SQL · Java |
-| **Backend** | FastAPI · Node.js · Express · REST · PostgreSQL · SQLite · MongoDB · Prisma |
-| **ML & data** | XGBoost · scikit-learn · pandas · NumPy |
-| **Tooling** | Git · GitHub Actions · Docker · Linux · pytest · Playwright |
-| **Practices** | ACID transactions · idempotency · concurrency control · audit trails · deterministic replay · static analysis |
+## 📊 GitHub Analytics
 
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=srthck&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&hide=issues&title_color=2563EB&text_color=94A3B8&icon_color=2563EB" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srthck&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=94A3B8" height="165" alt="Top languages" />
+
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=srthck&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&hide=issues&title_color=2563EB&text_color=475569&icon_color=2563EB" width="420"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=srthck&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=94A3B8&currStreakNum=94A3B8&sideNums=94A3B8&dates=94A3B8" alt="GitHub streak" />
+
+</div>
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=srthck&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies" />
+
+</div>
+
+### 📈 Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=srthck&bg_color=020617&color=2563EB&line=2563EB&point=F8FAFC&area=true&area_color=1E3A8A&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-kadam-102134360)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sarthak6001/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarthakkadam.sk07@gmail.com)
+
+<br>
+
+💭 **Make uncertainty explicit. Make the decision explainable. Fail closed.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,60:1E3A8A,100:020617&height=100&section=footer" width="100%"/>
 
 </div>
